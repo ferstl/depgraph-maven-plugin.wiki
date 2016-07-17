@@ -1,5 +1,23 @@
 Starting with version 2.0.0, the depgraph-maven-plugin offers a variety of styling options. Custom styles are defined in a JSON configuration file, which can be used in each goal of the depgraph-maven-plugin with the `customStyleConfiguration` property. Each goal does also provide a `printStyleConfiguration` option which outputs the actually used configuration in the build log.
 
+# Integrating a custom style configuration
+A custom style configuration can be integrated by pointing the `customStyleConfiguration` attribute to the location of the custom style configuration file. The custom configuration can either be located somewhere on the file system or on the classpath. For the latter case, you need to add a plugin dependency containing the style configuration and you need to prefix the style configuration location with `classpath:`:
+
+    <plugin>
+      <groupId>com.github.ferstl</groupId>
+      <artifactId>depgraph-maven-plugin</artifactId>
+      <configuration>
+        <customStyleConfiguration>classpath:custom-styles.json</customStyleConfiguration>
+      </configuration>
+      <dependencies>
+        <dependency>
+          <groupId>com.example</groupId>
+          <artifactId>style-artifact</artifactId>
+          <version>1.0</version>
+        </dependency>
+      <dependencies>
+    </plugin>
+
 # The Style Configuration File
 The style configuration file defines 5 styling elements:
 - Default style for nodes
@@ -101,5 +119,3 @@ The `edge_resolution_styles` element allows styling a dependency edge based on i
 
 In an aggregated graph, a dependency may occur in different scopes (in case the `mergeScopes` option is set to `true`). In this case, the most significant scope wins. This is the order of scopes from most to least significant:
 `compile` > `provided` > `runtime` > `test` > `system` . The `import` scope is not in the list because it is only used in `dependencyManagement` and will never occur on a dependency.
-
-# Integrating a custom style configuration
