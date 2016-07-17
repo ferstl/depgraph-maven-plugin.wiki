@@ -85,7 +85,7 @@ The `node_styles` element allows styling a node based on these attributes:
 - type
 - version
 
-The element contains a list of "style keys" followed by a node description in case a dependency node matches the key:
+The element contains a list of "style key"/"node style" pairs:
 
     "node_styles" : {
       <style-key-1> : { /* Attributes as described in the "Nodes" chapter */ },
@@ -93,11 +93,11 @@ The element contains a list of "style keys" followed by a node description in ca
       ...
     }
 
-The Style key is a comma-separated string in the form of `<groupId>,<artifactId>,<scope>,<type>,<version>`, where commas at the end can be omitted. For example, the style key `com.github.ferstl,,test` will match all `test` scope dependencies with groupId `com.github.ferstl`.
+The style key is a comma-separated string in the form of `<groupId>,<artifactId>,<scope>,<type>,<version>`, where commas at the end can be omitted. For example, the style key `com.github.ferstl,,test` will match all `test` scope dependencies with groupId `com.github.ferstl`.
 
-To find a matching style for a dependency, the list of node styles will be traversed from top to bottom and the first matching style will be used. So it is recommended to start the configuration with the most specific styles.
+To find a matching style for a dependency, the list of node styles will be traversed from top to bottom and the first matching style will be used. So it is recommended to start the configuration with the **most specific** styles.
 
-For `groupId`, `artifactId` and `version` there is a very simple wildcard support, e.g. `com.github.ferstl*` will match all dependencies with a groupId starting with `com.github.ferstl`. A wildcard can only occur at the end of a style key element.
+For `groupId`, `artifactId` and `version` there is a very simple wildcard support, e.g. `com.github.ferstl*` will match all dependencies with a groupId *starting with `com.github.ferstl`*. A wildcard can only occur at the end of a style key element.
 
 ### *`edge_resolution_styles`*: Styles for Different Edge Resolutions
 The `edge_resolution_styles` element allows styling a dependency edge based on the edge's resolution. An edge can have one of these four resolutions:
