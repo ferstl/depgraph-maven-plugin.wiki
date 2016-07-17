@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/ferstl/depgraph-maven-plugin/master/src/doc/aggregated-styled.png" alt="Dependency graph with custom styles"/>
+
 Starting with version 2.0.0, the depgraph-maven-plugin offers a variety of styling options. Custom styles are defined in a JSON configuration file, which can be used in each goal of the depgraph-maven-plugin with the `customStyleConfiguration` property. Each goal does also provide a `printStyleConfiguration` option which outputs the actually used configuration in the build log.
 
 # Integrating a Custom Style Configuration
