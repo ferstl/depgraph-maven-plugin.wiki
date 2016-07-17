@@ -1,6 +1,6 @@
 Starting with version 2.0.0, the depgraph-maven-plugin offers a variety of styling options. Custom styles are defined in a JSON configuration file, which can be used in each goal of the depgraph-maven-plugin with the `customStyleConfiguration` property. Each goal does also provide a `printStyleConfiguration` option which outputs the actually used configuration in the build log.
 
-# Integrating a custom style configuration
+# Integrating a Custom Style Configuration
 A custom style configuration can be integrated by pointing the `customStyleConfiguration` attribute to the location of the custom style configuration file. The custom configuration can either be located somewhere on the file system or on the classpath. For the latter case, you need to add a plugin dependency containing the style configuration and you need to prefix the style configuration location with `classpath:`:
 
     <plugin>
@@ -69,12 +69,12 @@ The `default_node` element defines how a node in the dependency graph should gen
 
     "default_node" : { /* Attributes as described in the "Nodes" chapter */ }
 
-### *`default_edge`*: Default style for edges
+### *`default_edge`*: Default Style for Edges
 The `default_edge` element defines how an edge in the dependency graph should generally look like.
 
 "default_node" : { /* Attributes as described in the "Edges" chapter */ }
 
-### *`node_styles`*: Styles for different combinations of node properties
+### *`node_styles`*: Styles for Different Combinations of Node Properties
 
 The `node_styles` element allows styling a node based on these attributes:
 - groupId
@@ -97,7 +97,7 @@ To find a matching style for a dependency, the list of node styles will be trave
 
 For `groupId`, `artifactId` and `version` there is a very simple wildcard support, e.g. `com.github.ferstl*` will match all dependencies with a groupId starting with `com.github.ferstl`. A wildcard can only occur at the end of a style key element.
 
-### *`edge_resolution_styles`*: Styles for different edge resolutions
+### *`edge_resolution_styles`*: Styles for Different Edge Resolutions
 The `edge_resolution_styles` element allows styling a dependency edge based on the edge's resolution. An edge can have one of these four resolutions:
 - `included`: A regular dependency edge. The target dependency will be included.
 - `omitted_for_duplicate`: The target dependency is omitted since it is `included` by another dependency edge
