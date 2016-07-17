@@ -58,7 +58,7 @@ The `default_edge` element defines how an edge in the dependency graph should ge
 
 ### *`node_styles`*: Styles for different combinations of node properties
 
-The `node_styles` elements allows styling a node based on these attributes:
+The `node_styles` element allows styling a node based on these attributes:
 - groupId
 - artifactId
 - scope
@@ -80,8 +80,26 @@ To find a matching style for a dependency, the list of node styles will be trave
 For `groupId`, `artifactId` and `version` there is a very simple wildcard support, e.g. `com.github.ferstl*` will match all dependencies with a groupId starting with `com.github.ferstl`. A wildcard can only occur at the end of a style key element.
 
 ### *`edge_resolution_styles`*: Styles for different edge resolutions
+The `edge_resolution_styles` element allows styling a dependency edge based on the edge's resolution. An edge can have one of these four resolutions:
+- `included`: A regular dependency edge. The target dependency will be included.
+- `omitted_for_duplicate`: The target dependency is omitted since it is `included` by another dependency edge
+- `ommitted_for_conflict`: The target dependency is omitted since its version is conflicting with another version of the same dependency.
+- `omitted_for_cycle`: The target dependency is omitted since adding the edge would introduce a cycle.
 
-### *`edge_scope_styles`*: Styles for edges depending on the scope of the target dependency
+    "edge_resolution_styles" : {
+       <resolution> : { /* Attributes as described in the "Edges" chapter */ },
+       ...
+    }
 
+### *`edge_scope_styles`*: Edge styles depending target dependency's scope
+The `edge_resolution_styles` element allows styling a dependency edge based on its target dependency's scope. This element has only an effect for `included` edges (see above).
+
+    "edge_scope_styles" : {
+      <scope> : { /* Attributes as described in the "Edges" chapter */ },
+      ...
+    }
+
+In an aggregated graph, a dependency may occur in different scopes (in case the `mergeScopes` option is set to `true`). In this case, the most significant scope wins. This is the order of scopes from most to least significant:
+`compile` > `provided` > `runtime` > `test` > `system` . The `import` scope is not in the list because it is only used in `dependencyManagement` and will never occur on a dependency.
 
 # Integrating a custom style configuration
