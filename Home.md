@@ -1,1 +1,2 @@
-Welcome to the depgraph-maven-plugin wiki!
+# Contents
+- [[Styling]]
