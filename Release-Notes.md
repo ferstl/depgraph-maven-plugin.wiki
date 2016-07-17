@@ -6,7 +6,7 @@
  - [Issue #10](https://github.com/ferstl/depgraph-maven-plugin/issues/10): Add new option `mergeScopes` to show only one node that occurs in different scopes (this can happen only in the aggregated graphs).
 - Add a new [depgraph:example](https://ferstl.github.io/depgraph-maven-plugin/example-mojo.html) goal that prints a static dependency graph. Useful for testing styles or filters.
 
-## Bug Fixes
+### Bug Fixes
 - [Issue #14](https://github.com/ferstl/depgraph-maven-plugin/issues/14) and [Issue #15](https://github.com/ferstl/depgraph-maven-plugin/issues/15): Handle edge rendering correctly for any combinations of `showDuplicates` and `showConflicts`
 
 ## Version 1.0.4
