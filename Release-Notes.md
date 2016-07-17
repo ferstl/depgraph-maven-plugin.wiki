@@ -1,4 +1,4 @@
-# Version 2.0.0
+# Version 2.0.1
 ### New Features
 - Add various styling options. See the [[Styling Wiki page|Styling]]
 - Styling improvements:
@@ -8,6 +8,9 @@
 
 ### Bug Fixes
 - [Issue #14](https://github.com/ferstl/depgraph-maven-plugin/issues/14) and [Issue #15](https://github.com/ferstl/depgraph-maven-plugin/issues/15): Handle edge rendering correctly for any combinations of `showDuplicates` and `showConflicts`
+
+# Version 2.0.0
+Broken, do not use!
 
 # Version 1.0.4
 ### New Features
