@@ -1,16 +1,17 @@
 <img src="https://raw.githubusercontent.com/ferstl/depgraph-maven-plugin/master/src/doc/aggregated-styled.png" alt="Dependency graph with custom styles"/>
 
-Starting with version 2.0.0, the depgraph-maven-plugin offers a variety of styling options. Custom styles are defined in a JSON configuration file, which can be used in each goal of the depgraph-maven-plugin with the `customStyleConfiguration` property. Each goal does also provide a `printStyleConfiguration` option which outputs the actually used configuration in the build log.
+Starting with version 2.0.0, the depgraph-maven-plugin offers a variety of styling options. Custom styles are defined in a JSON configuration file, which can be used in each goal of the depgraph-maven-plugin.
 
 # Integrating a Custom Style Configuration
-A custom style configuration can be integrated by pointing the `customStyleConfiguration` attribute to the location of the custom style configuration file. The custom configuration can either be located somewhere on the file system or on the classpath. For the latter case, you need to add a plugin dependency containing the style configuration and you need to prefix the style configuration location with `classpath:`:
+A custom style configuration can be integrated by pointing the `customStyleConfiguration` property to the location of the custom style configuration file.
+
+    mvn depgraph:graph -DcustomStyleConfiguration=/path/to/my/custom/configuration.json
+
+The custom configuration file can either be located somewhere on the file system or on the classpath. To put a style configuration file onto the classpath, you need to add a plugin dependency containing the configuration file:
 
     <plugin>
       <groupId>com.github.ferstl</groupId>
       <artifactId>depgraph-maven-plugin</artifactId>
-      <configuration>
-        <customStyleConfiguration>classpath:custom-styles.json</customStyleConfiguration>
-      </configuration>
       <dependencies>
         <dependency>
           <groupId>com.example</groupId>
@@ -19,6 +20,16 @@ A custom style configuration can be integrated by pointing the `customStyleConfi
         </dependency>
       <dependencies>
     </plugin>
+
+Additionally, you need to prefix the style configuration location with `classpath:`
+
+    mvn depgraph:graph -DcustomStyleConfiguration=classpath:my-style-configuration.json
+
+As with any other properties, you can also define the style configuration files directly in the plugin's `<configuration>` section in the POM file.
+
+A custom style configuration will be merged with the built-in defaults. To print the the actually used configuration, you can run each goal with `printStyleConfiguration` set to true:
+
+   mvn depgraph:graph -DprintStyleConfiguration=true
 
 # The Style Configuration File
 The style configuration file defines 5 styling elements:
