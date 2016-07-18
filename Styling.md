@@ -71,10 +71,14 @@ The `default-node` element defines how a node in the dependency graph should gen
 
     "default-node" : { /* Attributes as described in the "Nodes" chapter */ }
 
+---
+
 ### *`default-edge`*: Default Style for Edges
 The `default-edge` element defines how an edge in the dependency graph should generally look like.
 
 "default-node" : { /* Attributes as described in the "Edges" chapter */ }
+
+---
 
 ### *`node-styles`*: Styles for Different Combinations of Node Properties
 
@@ -99,6 +103,8 @@ To find a matching style for a dependency, the list of node styles will be trave
 
 For `groupId`, `artifactId` and `version` there is a very simple wildcard support, e.g. `com.github.ferstl*` will match all dependencies with a groupId *starting with `com.github.ferstl`*. A wildcard can only occur at the end of a style key element.
 
+---
+
 ### *`edge-resolution-styles`*: Styles for Different Edge Resolutions
 The `edge-resolution-styles` element allows styling a dependency edge based on the edge's resolution. An edge can have one of these four resolutions:
 - `included`: A regular dependency edge. The target dependency will be included.
@@ -110,6 +116,8 @@ The `edge-resolution-styles` element allows styling a dependency edge based on t
        <resolution> : { /* Attributes as described in the "Edges" chapter */ },
        ...
     }
+
+---
 
 ### *`edge-scope-styles`*: Edge styles depending target dependency's scope
 The `edge-resolution-styles` element allows styling a dependency edge based on its target dependency's scope. This element has only an effect for `included` edges (see above).
