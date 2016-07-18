@@ -49,13 +49,13 @@ The building blocks of the style configuration are attributes describing **fonts
 | `type` | Either `box` , `ellipse` or `polygon`. |
 | `sides` | Only relevant for type `polygon`. Defines the number of the polygon's sides. |
 | `color` | Text color: See http://www.graphviz.org/doc/info/attrs.html#d:color |
-| `fill_color` | Fill color: See http://www.graphviz.org/doc/info/attrs.html#d:fillcolor |
+| `fill-color` | Fill color: See http://www.graphviz.org/doc/info/attrs.html#d:fillcolor |
 | `style` | Style of the node: See http://www.graphviz.org/doc/info/attrs.html#d:style |
-| `default_font` | Default font used for text in the node. |
-| `group_id_font` | Font to be used for the dependency's group ID. |
-| `artifact_id_font` | Font to be used for the dependency's artifact ID. |
-| `version_font` | Font to be used for the dependency's version. |
-| `scope_font` | Font to be used for the dependency's scope. |
+| `default-font` | Default font used for text in the node. |
+| `group-id-font` | Font to be used for the dependency's group ID. |
+| `artifact-id-font` | Font to be used for the dependency's artifact ID. |
+| `version-font` | Font to be used for the dependency's version. |
+| `scope-font` | Font to be used for the dependency's scope. |
 
 ### Edges
 
@@ -66,19 +66,19 @@ The building blocks of the style configuration are attributes describing **fonts
 | `font` | Font to be used for labels on the edge. |
 
 ## The Styling Elements
-### *`default_node`*: Default style for nodes
-The `default_node` element defines how a node in the dependency graph should generally look like.
+### *`default-node`*: Default style for nodes
+The `default-node` element defines how a node in the dependency graph should generally look like.
 
-    "default_node" : { /* Attributes as described in the "Nodes" chapter */ }
+    "default-node" : { /* Attributes as described in the "Nodes" chapter */ }
 
-### *`default_edge`*: Default Style for Edges
-The `default_edge` element defines how an edge in the dependency graph should generally look like.
+### *`default-edge`*: Default Style for Edges
+The `default-edge` element defines how an edge in the dependency graph should generally look like.
 
-"default_node" : { /* Attributes as described in the "Edges" chapter */ }
+"default-node" : { /* Attributes as described in the "Edges" chapter */ }
 
-### *`node_styles`*: Styles for Different Combinations of Node Properties
+### *`node-styles`*: Styles for Different Combinations of Node Properties
 
-The `node_styles` element allows styling a node based on these attributes:
+The `node-styles` element allows styling a node based on these attributes:
 - groupId
 - artifactId
 - scope
@@ -87,7 +87,7 @@ The `node_styles` element allows styling a node based on these attributes:
 
 The element contains a list of "style key"/"node style" pairs:
 
-    "node_styles" : {
+    "node-styles" : {
       <style-key-1> : { /* Attributes as described in the "Nodes" chapter */ },
       <style-key-2> : { /* Attributes as described in the "Nodes" chapter */ },
       ...
@@ -99,22 +99,22 @@ To find a matching style for a dependency, the list of node styles will be trave
 
 For `groupId`, `artifactId` and `version` there is a very simple wildcard support, e.g. `com.github.ferstl*` will match all dependencies with a groupId *starting with `com.github.ferstl`*. A wildcard can only occur at the end of a style key element.
 
-### *`edge_resolution_styles`*: Styles for Different Edge Resolutions
-The `edge_resolution_styles` element allows styling a dependency edge based on the edge's resolution. An edge can have one of these four resolutions:
+### *`edge-resolution-styles`*: Styles for Different Edge Resolutions
+The `edge-resolution-styles` element allows styling a dependency edge based on the edge's resolution. An edge can have one of these four resolutions:
 - `included`: A regular dependency edge. The target dependency will be included.
-- `omitted_for_duplicate`: The target dependency is omitted since it is `included` by another dependency edge
-- `ommitted_for_conflict`: The target dependency is omitted since its version is conflicting with another version of the same dependency.
-- `omitted_for_cycle`: The target dependency is omitted since adding the edge would introduce a cycle.
+- `omitted-for-duplicate`: The target dependency is omitted since it is `included` by another dependency edge
+- `ommitted-for-conflict`: The target dependency is omitted since its version is conflicting with another version of the same dependency.
+- `omitted-for-cycle`: The target dependency is omitted since adding the edge would introduce a cycle.
 
-    "edge_resolution_styles" : {
+    "edge-resolution-styles" : {
        <resolution> : { /* Attributes as described in the "Edges" chapter */ },
        ...
     }
 
-### *`edge_scope_styles`*: Edge styles depending target dependency's scope
-The `edge_resolution_styles` element allows styling a dependency edge based on its target dependency's scope. This element has only an effect for `included` edges (see above).
+### *`edge-scope-styles`*: Edge styles depending target dependency's scope
+The `edge-resolution-styles` element allows styling a dependency edge based on its target dependency's scope. This element has only an effect for `included` edges (see above).
 
-    "edge_scope_styles" : {
+    "edge-scope-styles" : {
       <scope> : { /* Attributes as described in the "Edges" chapter */ },
       ...
     }
