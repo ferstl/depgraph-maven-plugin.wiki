@@ -29,7 +29,7 @@ As with any other properties, you can also define the style configuration files 
 
 A custom style configuration will be merged with the built-in defaults. To print the the actually used configuration, you can run each goal with `printStyleConfiguration` set to true:
 
-   mvn depgraph:graph -DprintStyleConfiguration=true
+    mvn depgraph:graph -DprintStyleConfiguration=true
 
 # The Style Configuration File
 The style configuration file defines 5 styling elements:
