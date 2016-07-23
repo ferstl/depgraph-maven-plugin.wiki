@@ -87,7 +87,7 @@ The `default-node` element defines how a node in the dependency graph should gen
 ### *`default-edge`*: Default Style for Edges
 The `default-edge` element defines how an edge in the dependency graph should generally look like.
 
-"default-node" : { /* Attributes as described in the "Edges" chapter */ }
+    "default-node" : { /* Attributes as described in the "Edges" chapter */ }
 
 ---
 
