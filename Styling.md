@@ -39,7 +39,7 @@ The style configuration file defines 5 styling elements:
 - Styles for different edge resolutions
 - Styles for edges depending on the scope of the target dependency
 
-Each of these elements is optional. If they a not defined a default will be used. The built-in defaults are defined [here](https://github.com/ferstl/depgraph-maven-plugin/blob/master/src/main/resources/default-style.json).
+Each of these elements is optional. If they are not defined a default will be used. The built-in defaults are defined [here](https://github.com/ferstl/depgraph-maven-plugin/blob/master/src/main/resources/default-style.json).
 
 ## Building Blocks
 The building blocks of the style configuration are attributes describing **fonts**, **nodes** and **edges** in the dependency graph.
