@@ -1,3 +1,12 @@
+#Version 2.1.0
+### New Features
+- [Issue #19](https://github.com/ferstl/depgraph-maven-plugin/issues/10)
+  - Dependency graphs can alternatively created in GML by setting `-DgraphFormat=gml` or by configuring the format in the POM file.
+  - The plugin has been refactored to integrate further graph formats more easily in the future.
+
+### Bugfixes
+\-
+
 # Version 2.0.1
 ### New Features
 - Add various styling options. See the [[Styling Wiki page|Styling]]
