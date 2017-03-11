@@ -47,11 +47,11 @@ The building blocks of the style configuration are attributes describing **fonts
 
 ### Fonts
 
-| Attribute | Value |
-|:--------- |:----- |
-| `name` | Name of the font: See http://www.graphviz.org/doc/info/attrs.html#d:fontname |
-| `size` | Font size in points: http://www.graphviz.org/doc/info/attrs.html#a:fontsize |
-| `color` | Font color: See http://www.graphviz.org/doc/info/attrs.html#d:color |
+| Attribute | Since | Value |
+|:--------- |:----- |:----- |
+| `name` | 2.0.0 | Name of the font: See http://www.graphviz.org/doc/info/attrs.html#d:fontname |
+| `size` | 2.0.0 | Font size in points: http://www.graphviz.org/doc/info/attrs.html#a:fontsize |
+| `color` | 2.0.0 | Font color: See http://www.graphviz.org/doc/info/attrs.html#d:color |
 
 ### Graph
 
@@ -61,26 +61,26 @@ The building blocks of the style configuration are attributes describing **fonts
 
 ### Nodes
 
-| Attribute | Value |
-|:--------- |:----- |
-| `type` | Either `box` , `ellipse` or `polygon`. |
-| `sides` | Only relevant for type `polygon`. Defines the number of the polygon's sides. |
-| `color` | Text color: See http://www.graphviz.org/doc/info/attrs.html#d:color |
-| `fill-color` | Fill color: See http://www.graphviz.org/doc/info/attrs.html#d:fillcolor |
-| `style` | Style of the node: See http://www.graphviz.org/doc/info/attrs.html#d:style |
-| `default-font` | Default font used for text in the node. |
-| `group-id-font` | Font to be used for the dependency's group ID. |
-| `artifact-id-font` | Font to be used for the dependency's artifact ID. |
-| `version-font` | Font to be used for the dependency's version. |
-| `scope-font` | Font to be used for the dependency's scope. |
+| Attribute | Since | Value |
+|:--------- |:----- |:----- |
+| `type` | 2.0.0 | Either `box` , `ellipse` or `polygon`. |
+| `sides` | 2.0.0 | Only relevant for type `polygon`. Defines the number of the polygon's sides. |
+| `color` | 2.0.0 | Text color: See http://www.graphviz.org/doc/info/attrs.html#d:color |
+| `fill-color` | 2.0.0 | Fill color: See http://www.graphviz.org/doc/info/attrs.html#d:fillcolor |
+| `style` | 2.0.0 | Style of the node: See http://www.graphviz.org/doc/info/attrs.html#d:style |
+| `default-font` | 2.0.0 | Default font used for text in the node. |
+| `group-id-font` | 2.0.0 | Font to be used for the dependency's group ID. |
+| `artifact-id-font` | 2.0.0 | Font to be used for the dependency's artifact ID. |
+| `version-font` | 2.0.0 | Font to be used for the dependency's version. |
+| `scope-font` | 2.0.0 | Font to be used for the dependency's scope. |
 
 ### Edges
 
-| Attribute | Value |
-|:--------- |:----- |
-| `style` | Style of the edge: See http://www.graphviz.org/doc/info/attrs.html#d:style . |
-| `color` | Color of the edge: See See http://www.graphviz.org/doc/info/attrs.html#d:color . |
-| `font` | Font to be used for labels on the edge. |
+| Attribute | Since | Value |
+|:--------- |:----- |:----- |
+| `style` | 2.0.0 | Style of the edge: See http://www.graphviz.org/doc/info/attrs.html#d:style . |
+| `color` | 2.0.0 | Color of the edge: See See http://www.graphviz.org/doc/info/attrs.html#d:color . |
+| `font` | 2.0.0 | Font to be used for labels on the edge. |
 
 ## The Styling Elements
 ### *`graph`*: The general style for the graph
