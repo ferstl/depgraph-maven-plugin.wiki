@@ -33,6 +33,7 @@ A custom style configuration will be merged with the built-in defaults. To print
 
 # The Style Configuration File
 The style configuration file defines 5 styling elements:
+- General style for the graph
 - Default style for nodes
 - Default style for edges
 - Styles for different combinations of node properties
@@ -52,6 +53,11 @@ The building blocks of the style configuration are attributes describing **fonts
 | `size` | Font size in points: http://www.graphviz.org/doc/info/attrs.html#a:fontsize |
 | `color` | Font color: See http://www.graphviz.org/doc/info/attrs.html#d:color |
 
+### Graph
+
+| Attribute | Since | Value |
+|:--------- |:----- |:----- |
+| `rankdir` | 2.2.0 | Direction of the graph: See http://www.graphviz.org/doc/info/attrs.html#k:rankdir |
 
 ### Nodes
 
@@ -77,6 +83,9 @@ The building blocks of the style configuration are attributes describing **fonts
 | `font` | Font to be used for labels on the edge. |
 
 ## The Styling Elements
+### *`graph`*: The general style for the graph
+The `graph` element defines general styling options for the whole graph. Currently it does only support the [`rankdir`](http://www.graphviz.org/doc/info/attrs.html#k:rankdir) option.
+
 ### *`default-node`*: Default style for nodes
 The `default-node` element defines how a node in the dependency graph should generally look like.
 
