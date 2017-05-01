@@ -1,4 +1,25 @@
-#Version 2.1.0
+# Version 2.2.0
+### New Features
+- [Issue #23](https://github.com/ferstl/depgraph-maven-plugin/issues/23): Add new [style configuration](https://github.com/ferstl/depgraph-maven-plugin/wiki/Styling) option define the graph orientation. E.g. for a left-to-right orientation the configuration will look like this:
+
+  ```
+    {
+      "graph": {
+        "rankdir": "LR"
+      }
+    }
+  ```
+
+- [Issue #27](https://github.com/ferstl/depgraph-maven-plugin/issues/27): Allow the projects artifact ID as file name for the generated graphs. Deprecate the `outputFile` parameter
+  - Introduce a new option `useArtifactIdInFileName` to use the project's artifact ID for the file names of the generated graphs instead of `dependency-graph.dot` or `dependency-graph.gml`.
+  - Deprecate the `outputFile` parameter and replace it with two new parameters `outputDirectory` and `outputFileName`. Handling the new option `useArtifactIdInFileName` in the `outputFile` parameter would feel a bit counterintuitive. The `outputFile` parameter does still work as in older versions of the plugin in case it is explicitly used.
+
+### Improvements
+- [Issue #26](https://github.com/ferstl/depgraph-maven-plugin/issues/26): Each dependency graph will show at least the root module instead of an empty graph.
+- [Issue #30](https://github.com/ferstl/depgraph-maven-plugin/issues/30): Add styling for duplicate and conflicting dependencies in the GML format. In yEd such dependencies will be shown with red arrows.
+  ![yEd](https://raw.githubusercontent.com/ferstl/depgraph-maven-plugin/master/src/doc/yed.png)
+
+# Version 2.1.0
 ### New Features
 - [Issue #19](https://github.com/ferstl/depgraph-maven-plugin/issues/10)
   - Dependency graphs can alternatively created in GML by setting `-DgraphFormat=gml` or by configuring the format in the POM file.
