@@ -1,3 +1,7 @@
+# Version 2.2.1 (Bugfix)
+### Bugfixes
+- [Issue #42](https://github.com/ferstl/depgraph-maven-plugin/issues/42): Fixes a problem where a custom style configuration was not applied in some cases, e.g. when `-DshowGroupIds=false`.
+
 # Version 2.2.0
 ### New Features
 - [Issue #23](https://github.com/ferstl/depgraph-maven-plugin/issues/23): Add new [style configuration](https://github.com/ferstl/depgraph-maven-plugin/wiki/Styling) option define the graph orientation. E.g. for a left-to-right orientation the configuration will look like this:
