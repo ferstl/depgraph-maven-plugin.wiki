@@ -3,7 +3,7 @@
 - New graph formats (`-DgraphFormat=<format>`)
   - `json` ([Issue #32](https://github.com/ferstl/depgraph-maven-plugin/issues/32)):<br/>Using this format will also enable the options `showGroupIds`, `showVersions`, `showTypes` and `showClassifiers`. The idea behind enabling these options is that the consumer of the JSON data, for example a Javascript library, should do its own filtering of the data. This behavior can be disabled by setting `-DshowAllAttributesForJson=false`.<br/>Thanks to [@ibirrer](https://github.com/ibirrer) for the initial contribution!
 
-  - `text` ([Issue #50](https://github.com/ferstl/depgraph-maven-plugin/issues/50)):<br/>Writes the graph as text to a file and on the console. The text graph is a more powerful alternative to `mvn dependency:tree` as it supports all the filtering and analyzing options of this plugin.
+  - `text` ([Issue #50](https://github.com/ferstl/depgraph-maven-plugin/issues/50)):<br/>Writes the graph as text to a file and on the console. The text graph is a more powerful alternative to `mvn dependency:tree` as it supports all the filtering and analyzing options of this plugin.<br/>For the aggregated graphs the option `-DrepeatTransitiveDependenciesInTextGraph` will show transitive dependencies on each node. Without this option (which is the default) transitive dependencies will only be shown the first time they occur.
 
   - `puml` aka. PlantUML ([Issue #39](https://github.com/ferstl/depgraph-maven-plugin/issues/39)):<br/>This format allows displaying the dependency graph directly in IntelliJ with the [PlantUML plugin](https://plugins.jetbrains.com/plugin/7017-plantuml-integration).<br/>Thanks to [@gushakov](https://github.com/gushakov) for the initial contribution!
 
