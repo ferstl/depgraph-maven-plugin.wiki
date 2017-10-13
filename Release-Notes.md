@@ -13,7 +13,7 @@
   |---|---|
   |[[/images/aggregated-styled-old.png]]|[[/images/aggregated-styled-optimized.png]]|
 
-  The optimized algorithm considers the reactor build order of the Maven modules and omits all subsequent edges that are already reachable via a different path in the dependency graph. This removes a lot of clutter from the aggregated graphs and reveals the architecture of a multi-module project much better than the old version. With `-DreduceEdges=false`, the old algorithm can still be used.
+  The optimized algorithm considers the reactor build order of the Maven modules and omits all subsequent edges that are already reachable via a different path in the dependency graph. This removes a lot of clutter from the aggregated graphs and reveals the architecture of a multi-module project much better than the old version. With `-DreduceEdges=false`, the old algorithm can still be used.<br/>Note that test dependencies can not be optimized since they are not transitive.
 
 
 # Version 2.2.1 (Bugfix)
