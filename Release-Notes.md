@@ -1,8 +1,9 @@
 # Version 3.0.0 (unreleased yet)
 ### New Features
 - New graph formats (`-DgraphFormat=<format>`)
-  - `json` ([Issue #32](https://github.com/ferstl/depgraph-maven-plugin/issues/32)):<br/>Using this format will also enable the options `showGroupIds`, `showVersions`, `showTypes` and `showClassifiers`. The idea of this behavior is that the consumer of the JSON data, for example a Javascript library, will do its own filtering of the data. This behavior can be disabled by setting `-DshowAllAttributesForJson=false`.
+  - `json` ([Issue #32](https://github.com/ferstl/depgraph-maven-plugin/issues/32)):<br/>Using this format will also enable the options `showGroupIds`, `showVersions`, `showTypes` and `showClassifiers`. The idea of this behavior is that the consumer of the JSON data, for example a Javascript library, will do its own filtering of the data. This behavior can be disabled by setting `-DshowAllAttributesForJson=false`.<br/>Thanks to [@ibirrer](https://github.com/ibirrer) for the initial contribution!
 
+  - `text` ([Issue #50](https://github.com/ferstl/depgraph-maven-plugin/issues/50)):<br/>Outputs the graph as text to a file and on the console as text. The text graph is a much more powerful alternative to `mvn dependency:tree` as it has several options for filtering and analyzing the dependency graph.
 
 # Version 2.2.1 (Bugfix)
 ### Bugfixes
