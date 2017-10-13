@@ -17,6 +17,12 @@
 
 - New options to include/exclude transitive dependencies ([Issue @22](https://github.com/ferstl/depgraph-maven-plugin/issues/22)):<br/>With the options `-DtransitiveIncludes` and `-DtransitiveExcludes` the dependency graph can be filtered based on transitive dependencies. This allows analyzing the dependency graph for wanted or unwanted dependencies.
 
+### Improvements
+- Support for dependency types and classifiers ([Issue #45](https://github.com/ferstl/depgraph-maven-plugin/issues/45)):<br/>Types and classifiers can be shown in the graph with the options `-DshowTypes` and `-DshowClassifiers`
+- Merge dependency types and classifiers (Issues [#38](https://github.com/ferstl/depgraph-maven-plugin/issues/38), [#46](https://github.com/ferstl/depgraph-maven-plugin/issues/46)):<br/>The options `-DmergeTypes` and `-DmergeClassifiers` allows to merge the same dependency into one graph node if it appears with multiple times with different types and/or classifiers.
+
+### Bugfixes
+
 # Version 2.2.1 (Bugfix)
 ### Bugfixes
 - [Issue #42](https://github.com/ferstl/depgraph-maven-plugin/issues/42): Fixes a problem where a custom style configuration was not applied in some cases, e.g. when `-DshowGroupIds=false`.
