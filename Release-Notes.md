@@ -7,7 +7,7 @@
 
   - `puml` aka. PlantUML ([Issue #39](https://github.com/ferstl/depgraph-maven-plugin/issues/39)):<br/>This format allows displaying the data directly in IntelliJ with the [PlantUML plugin](https://plugins.jetbrains.com/plugin/7017-plantuml-integration).<br/>Thanks to [@gushakov](https://github.com/gushakov) for the initial contribution!
 
-- Optimized algorithm for aggregated graphs ([Issue #34](https://github.com/ferstl/depgraph-maven-plugin/issues/34))<br/>The algorithm for creating aggregated graphs was optimized to omit redundant edges compared to the original version.<br/>Example:
+- Optimized algorithm for aggregated graphs ([Issue #34](https://github.com/ferstl/depgraph-maven-plugin/issues/34))<br/>The algorithm for creating aggregated graphs was optimized to omit redundant edges compared to the original version.<br/>**Example:**
 
   |Old algorithm|New Algorithm|
   |---|---|
