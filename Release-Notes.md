@@ -7,7 +7,14 @@
 
   - `puml` aka. PlantUML ([Issue #39](https://github.com/ferstl/depgraph-maven-plugin/issues/39)):<br/>Allows displaying the data directly in IntelliJ with the [PlantUML plugin](https://plugins.jetbrains.com/plugin/7017-plantuml-integration).<br/>Thanks to [@gushakov](https://github.com/gushakov) for the initial contribution.
 
-- Optimized algorithm for aggregated graphs ([Issue #34](https://github.com/ferstl/depgraph-maven-plugin/issues/34))<br/>The algorithm for creating aggregated graphs has been optimized to show much less edges than the original version.
+- Optimized algorithm for aggregated graphs ([Issue #34](https://github.com/ferstl/depgraph-maven-plugin/issues/34))<br/>The algorithm for creating aggregated graphs has been optimized to omit redundant edges than the original version.
+
+  |Old algorithm|New Algorithm|
+  |---|---|
+  |[[/images/aggregated-styled-old.png]]|[[/images/aggregated-styled-optimized.png]]|
+
+  The optimized algorithm considers the reactor build order of the Maven modules and omits all subsequent edges that are already reachable via a different path in the dependency graph. This removes a lot of clutter from the aggregated graphs and reveals the architecture of a multi-module project much better than the old version. With `-DreduceEdges=false`, the old algorithm can still be used.
+
 
 # Version 2.2.1 (Bugfix)
 ### Bugfixes
