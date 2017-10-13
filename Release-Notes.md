@@ -15,13 +15,18 @@
 
   The optimized algorithm considers the reactor build order of the Maven modules and omits all subsequent edges that are already reachable via a different path in the dependency graph. This removes a lot of clutter from the aggregated graphs and reveals the architecture of a multi-module project much better than the old version. With `-DreduceEdges=false` the old algorithm can still be used.<br/>Note that test dependencies can not be optimized since they are not transitive.
 
-- New options to include/exclude transitive dependencies ([Issue @22](https://github.com/ferstl/depgraph-maven-plugin/issues/22)):<br/>With the options `-DtransitiveIncludes` and `-DtransitiveExcludes` the dependency graph can be filtered based on transitive dependencies. This allows analyzing the dependency graph for wanted or unwanted dependencies.
+- New options to include/exclude transitive dependencies ([Issue #22](https://github.com/ferstl/depgraph-maven-plugin/issues/22)):<br/>With the options `-DtransitiveIncludes` and `-DtransitiveExcludes` the dependency graph can be filtered based on transitive dependencies. This allows analyzing the dependency graph for wanted or unwanted dependencies.
 
 ### Improvements
 - Support for dependency types and classifiers ([Issue #45](https://github.com/ferstl/depgraph-maven-plugin/issues/45)):<br/>Types and classifiers can be shown in the graph with the options `-DshowTypes` and `-DshowClassifiers`
+
 - Merge dependency types and classifiers (Issues [#38](https://github.com/ferstl/depgraph-maven-plugin/issues/38), [#46](https://github.com/ferstl/depgraph-maven-plugin/issues/46)):<br/>The options `-DmergeTypes` and `-DmergeClassifiers` allows to merge the same dependency into one graph node if it appears with multiple times with different types and/or classifiers.
 
+- Bottum-up instead of top-down construction of the dependency graph ([Issue #35](https://github.com/ferstl/depgraph-maven-plugin/issues/35), internal improvement):<br/>Instead of building the dependency graph from the root node to the child nodes, it is built from the child nodes up to the root node. The advantage of this approach is that the full path to the graph's root is known when a new edge is added. This makes the implementation of features like `targetIncludes` much easier. From a user's perspective this change does not make any difference, except that the nodes and edges might appear in a different order in the graph files.
+
 ### Bugfixes
+- Omitted siblings (solved with [Issue #22](https://github.com/ferstl/depgraph-maven-plugin/issues/22)):<br/>
+In case a dependency node was excluded with the `excludes` option, all of its siblings were also excluded from the dependency graph. As of this version, siblings of excluded dependency nodes will not be omitted anymore.
 
 # Version 2.2.1 (Bugfix)
 ### Bugfixes
