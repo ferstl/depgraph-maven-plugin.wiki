@@ -1,32 +1,33 @@
 # Version 3.0.0 (unreleased yet)
 ### New Features
 - New graph formats (`-DgraphFormat=<format>`)
-  - `json` ([Issue #32](https://github.com/ferstl/depgraph-maven-plugin/issues/32)):<br/>Using this format will also enable the options `showGroupIds`, `showVersions`, `showTypes` and `showClassifiers`. The idea of this behavior is that the consumer of the JSON data, for example a Javascript library, will do its own filtering of the data. This behavior can be disabled by setting `-DshowAllAttributesForJson=false`.<br/>Thanks to [@ibirrer](https://github.com/ibirrer) for the initial contribution!
+  - `json` ([Issue #32](https://github.com/ferstl/depgraph-maven-plugin/issues/32)):<br/>Using this format will also enable the options `showGroupIds`, `showVersions`, `showTypes` and `showClassifiers`. The idea behind enabling these options is that the consumer of the JSON data, for example a Javascript library, should do its own filtering of the data. This behavior can be disabled by setting `-DshowAllAttributesForJson=false`.<br/>Thanks to [@ibirrer](https://github.com/ibirrer) for the initial contribution!
 
-  - `text` ([Issue #50](https://github.com/ferstl/depgraph-maven-plugin/issues/50)):<br/>Outputs the graph as text to a file and on the console as text. The text graph is a much more powerful alternative to `mvn dependency:tree` as it has several options for filtering and analyzing the dependency graph.
+  - `text` ([Issue #50](https://github.com/ferstl/depgraph-maven-plugin/issues/50)):<br/>Writes the graph as text to a file *and on the console*. The text graph is a more powerful alternative to `mvn dependency:tree` as it supports all the filtering and analyzing options of this plugin.
 
-  - `puml` aka. PlantUML ([Issue #39](https://github.com/ferstl/depgraph-maven-plugin/issues/39)):<br/>Allows displaying the data directly in IntelliJ with the [PlantUML plugin](https://plugins.jetbrains.com/plugin/7017-plantuml-integration).<br/>Thanks to [@gushakov](https://github.com/gushakov) for the initial contribution.
+  - `puml` aka. PlantUML ([Issue #39](https://github.com/ferstl/depgraph-maven-plugin/issues/39)):<br/>This format allows displaying the data directly in IntelliJ with the [PlantUML plugin](https://plugins.jetbrains.com/plugin/7017-plantuml-integration).<br/>Thanks to [@gushakov](https://github.com/gushakov) for the initial contribution!
 
-- Optimized algorithm for aggregated graphs ([Issue #34](https://github.com/ferstl/depgraph-maven-plugin/issues/34))<br/>The algorithm for creating aggregated graphs has been optimized to omit redundant edges than the original version.<br/>Example:
+- Optimized algorithm for aggregated graphs ([Issue #34](https://github.com/ferstl/depgraph-maven-plugin/issues/34))<br/>The algorithm for creating aggregated graphs was optimized to omit redundant edges compared to the original version.<br/>Example:
 
   |Old algorithm|New Algorithm|
   |---|---|
   |[[/images/aggregated-styled-old.png]]|[[/images/aggregated-styled-optimized.png]]|
 
-  The optimized algorithm considers the reactor build order of the Maven modules and omits all subsequent edges that are already reachable via a different path in the dependency graph. This removes a lot of clutter from the aggregated graphs and reveals the architecture of a multi-module project much better than the old version. With `-DreduceEdges=false` the old algorithm can still be used.<br/>Note that test dependencies can not be optimized since they are not transitive.
+  The optimized algorithm considers the reactor build order of the Maven modules and omits all subsequent edges that are already reachable via a different path in the dependency graph. This removes a lot of clutter from the aggregated graphs and reveals the architecture of a multi-module projec better than the old version. With `-DreduceEdges=false` the old algorithm can still be used.<br/>Note that test dependencies can not be optimized since they are not transitive.<br/>
 
 - New options to include/exclude transitive dependencies ([Issue #22](https://github.com/ferstl/depgraph-maven-plugin/issues/22)):<br/>With the options `-DtransitiveIncludes` and `-DtransitiveExcludes` the dependency graph can be filtered based on transitive dependencies. This allows analyzing the dependency graph for wanted or unwanted dependencies.
 
 ### Improvements
-- Support for dependency types and classifiers ([Issue #45](https://github.com/ferstl/depgraph-maven-plugin/issues/45)):<br/>Types and classifiers can be shown in the graph with the options `-DshowTypes` and `-DshowClassifiers`
+- Support for dependency types and classifiers ([Issue #45](https://github.com/ferstl/depgraph-maven-plugin/issues/45)):<br/>Types and classifiers can be shown in the graph with the options `-DshowTypes` and `-DshowClassifiers`.
 
-- Merge dependency types and classifiers (Issues [#38](https://github.com/ferstl/depgraph-maven-plugin/issues/38), [#46](https://github.com/ferstl/depgraph-maven-plugin/issues/46)):<br/>The options `-DmergeTypes` and `-DmergeClassifiers` allows to merge the same dependency into one graph node if it appears with multiple times with different types and/or classifiers.
+- Merge dependency types and classifiers (Issues [#38](https://github.com/ferstl/depgraph-maven-plugin/issues/38), [#46](https://github.com/ferstl/depgraph-maven-plugin/issues/46)):<br/>The options `-DmergeTypes` and `-DmergeClassifiers` allow to merge the same dependency into one graph node if it appears multiple times with different types and/or classifiers.
 
-- Bottum-up instead of top-down construction of the dependency graph ([Issue #35](https://github.com/ferstl/depgraph-maven-plugin/issues/35), internal improvement):<br/>Instead of building the dependency graph from the root node to the child nodes, it is built from the child nodes up to the root node. The advantage of this approach is that the full path to the graph's root is known when a new edge is added. This makes the implementation of features like `targetIncludes` much easier. From a user's perspective this change does not make any difference, except that the nodes and edges might appear in a different order in the graph files.
+- Bottum-up instead of top-down construction of the dependency graph ([Issue #35](https://github.com/ferstl/depgraph-maven-plugin/issues/35), internal improvement):<br/>Instead of building the dependency graph from the root node to the child nodes, it is built from the child nodes up to the root node. The advantage of this approach is that the full path to the graph's root is known when a new edge in the graph is created. This makes the implementation of features like `targetIncludes` much easier. From a user's perspective this improvement does not make any difference, except that the nodes and edges might appear in a different order in the graph files.
 
 ### Bugfixes
-- Omitted siblings (solved with [Issue #22](https://github.com/ferstl/depgraph-maven-plugin/issues/22)):<br/>
+- Omitted siblings (fixed with [Issue #22](https://github.com/ferstl/depgraph-maven-plugin/issues/22)):<br/>
 In case a dependency node was excluded with the `excludes` option, all of its siblings were also excluded from the dependency graph. As of this version, siblings of excluded dependency nodes will not be omitted anymore.
+
 
 # Version 2.2.1 (Bugfix)
 ### Bugfixes
