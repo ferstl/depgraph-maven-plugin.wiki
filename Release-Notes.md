@@ -5,6 +5,8 @@
 
   - `text` ([Issue #50](https://github.com/ferstl/depgraph-maven-plugin/issues/50)):<br/>Outputs the graph as text to a file and on the console as text. The text graph is a much more powerful alternative to `mvn dependency:tree` as it has several options for filtering and analyzing the dependency graph.
 
+  - `puml` aka. PlantUML ([Issue #39](https://github.com/ferstl/depgraph-maven-plugin/issues/39)):<br/>Allows displaying the data directly in IntelliJ with the [PlantUML plugin](https://plugins.jetbrains.com/plugin/7017-plantuml-integration).<br/>Thanks to [@gushakov](https://github.com/gushakov) for the initial contribution.
+
 # Version 2.2.1 (Bugfix)
 ### Bugfixes
 - [Issue #42](https://github.com/ferstl/depgraph-maven-plugin/issues/42): Fixes a problem where a custom style configuration was not applied in some cases, e.g. when `-DshowGroupIds=false`.
