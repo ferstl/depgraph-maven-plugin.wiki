@@ -20,7 +20,7 @@
 ### Improvements
 - Support for dependency types and classifiers ([Issue #45](https://github.com/ferstl/depgraph-maven-plugin/issues/45)):<br/>Types and classifiers can now be shown in the graph with the options `-DshowTypes` and `-DshowClassifiers`.
 
-- Merge dependency types and classifiers (Issues [#38](https://github.com/ferstl/depgraph-maven-plugin/issues/38), [#46](https://github.com/ferstl/depgraph-maven-plugin/issues/46)):<br/>The options `-DmergeTypes` and `-DmergeClassifiers` allow to merge the same dependency into one graph node if it appears multiple times with different types and/or classifiers.
+- Merge dependency types and classifiers (Issues [#38](https://github.com/ferstl/depgraph-maven-plugin/issues/38), [#46](https://github.com/ferstl/depgraph-maven-plugin/issues/46)):<br/>The options `-DmergeTypes` and `-DmergeClassifiers` allow merging the same dependency into one graph node if the dependency appears in different types and/or classifiers.
 
 - Bottum-up instead of top-down construction of the dependency graph ([Issue #35](https://github.com/ferstl/depgraph-maven-plugin/issues/35), internal improvement):<br/>Instead of building the dependency graph from the root node to the child nodes, it is built from the child nodes up to the root node. The advantage of this approach is that the full path to the graph's root is known when a new edge in the graph is created. This makes the implementation of features like `targetIncludes` much easier. From a user's perspective this improvement does not make any difference, except that the nodes and edges might appear in a different order in the graph files.
 
