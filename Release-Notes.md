@@ -7,6 +7,8 @@
 
   - `puml` aka. PlantUML ([Issue #39](https://github.com/ferstl/depgraph-maven-plugin/issues/39)):<br/>Allows displaying the data directly in IntelliJ with the [PlantUML plugin](https://plugins.jetbrains.com/plugin/7017-plantuml-integration).<br/>Thanks to [@gushakov](https://github.com/gushakov) for the initial contribution.
 
+- Optimized algorithm for aggregated graphs ([Issue #34](https://github.com/ferstl/depgraph-maven-plugin/issues/34))<br/>The algorithm for creating aggregated graphs has been optimized to show much less edges than the original version.
+
 # Version 2.2.1 (Bugfix)
 ### Bugfixes
 - [Issue #42](https://github.com/ferstl/depgraph-maven-plugin/issues/42): Fixes a problem where a custom style configuration was not applied in some cases, e.g. when `-DshowGroupIds=false`.
