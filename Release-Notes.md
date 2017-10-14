@@ -1,4 +1,5 @@
-# Version 3.0.0 (unreleased yet)
+# Version 3.0.0
+*Released on 2017-10-14*
 ### New Features
 - New graph formats (`-DgraphFormat=<format>`)
   - `json` ([Issue #32](https://github.com/ferstl/depgraph-maven-plugin/issues/32)):<br/>Using this format will also enable the options `showGroupIds`, `showVersions`, `showTypes` and `showClassifiers`. The idea behind enabling these options is that the consumer of the JSON data, for example a Javascript library, should do its own filtering of the data. This behavior can be disabled by setting `-DshowAllAttributesForJson=false`.<br/>Thanks to [@ibirrer](https://github.com/ibirrer) for the initial contribution!
