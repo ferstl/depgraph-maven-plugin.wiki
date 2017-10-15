@@ -31,10 +31,12 @@ In case a dependency node was filtered using the `includes` or `excludes` option
 
 
 # Version 2.2.1 (Bugfix)
+*Released on 2017-07-05*
 ### Bugfixes
 - [Issue #42](https://github.com/ferstl/depgraph-maven-plugin/issues/42): Fixes a problem where a custom style configuration was not applied in some cases, e.g. when `-DshowGroupIds=false`.
 
 # Version 2.2.0
+*Released on 2017-05-01*
 ### New Features
 - [Issue #23](https://github.com/ferstl/depgraph-maven-plugin/issues/23): Add new [style configuration](https://github.com/ferstl/depgraph-maven-plugin/wiki/Styling) option define the graph orientation. E.g. for a left-to-right orientation the configuration will look like this:
 
@@ -56,6 +58,7 @@ In case a dependency node was filtered using the `includes` or `excludes` option
   ![yEd](https://raw.githubusercontent.com/ferstl/depgraph-maven-plugin/master/src/doc/yed.png)
 
 # Version 2.1.0
+*Released on 2017-03-04*
 ### New Features
 - [Issue #19](https://github.com/ferstl/depgraph-maven-plugin/issues/10)
   - Dependency graphs can alternatively created in GML by setting `-DgraphFormat=gml` or by configuring the format in the POM file.
@@ -65,6 +68,7 @@ In case a dependency node was filtered using the `includes` or `excludes` option
 \-
 
 # Version 2.0.1
+*Released on 2016-07-17*
 ### New Features
 - Add various styling options. See the [[Styling Wiki page|Styling]]
 - Styling improvements:
@@ -76,9 +80,11 @@ In case a dependency node was filtered using the `includes` or `excludes` option
 - [Issue #14](https://github.com/ferstl/depgraph-maven-plugin/issues/14) and [Issue #15](https://github.com/ferstl/depgraph-maven-plugin/issues/15): Handle edge rendering correctly for any combinations of `showDuplicates` and `showConflicts`
 
 # Version 2.0.0
+*Released on 2016-07-17*
 Broken, do not use!
 
 # Version 1.0.4
+*Released on 2016-05-29*
 ### New Features
 - [Issue #9](https://github.com/ferstl/depgraph-maven-plugin/issues/9): Introduce new `targetDependencies` option to show only modules that lead to a set of dependencies
 
@@ -86,6 +92,7 @@ Broken, do not use!
 \-
 
 # Version 1.0.3
+*Released on 2016-02-19*
 ### New Features
 - [Issue #6](https://github.com/ferstl/depgraph-maven-plugin/issues/6): Introduce new `showGroupIds` option to show the groupIds of dependencies
 
@@ -93,6 +100,7 @@ Broken, do not use!
 \-
 
 # Version 1.0.2
+*Released on 2015-06-24*
 ### New Features
 \-
 
@@ -101,6 +109,7 @@ Broken, do not use!
 
 
 # Version 1.0.1
+*Released on 2014-10-02*
 ### New Features 
 [Issue #1](https://github.com/ferstl/depgraph-maven-plugin/issues/1): Add a goal prefix to allow a more convenient plugin execution.
 
@@ -108,4 +117,5 @@ Broken, do not use!
 \-
 
 # Version 1.0.0
+*Released on 2014-10-02*
 First version
