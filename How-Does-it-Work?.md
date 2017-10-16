@@ -2,9 +2,9 @@
 
 |Call|Stack|Graph|
 |---|---|---|
-|`visit(A)`|[[images/how-does-it-work/visit-A-stack.png]]|x|
-|`visit(B)`|[[images/how-does-it-work/visit-B-stack.png]]|x|
-|`visit(C)`|[[images/how-does-it-work/visit-C-stack.png]]|x|
+|`visit(A)`|[[images/how-does-it-work/visit-A-stack.png]]|n/a|
+|`visit(B)`|[[images/how-does-it-work/visit-B-stack.png]]|n/a|
+|`visit(C)`|[[images/how-does-it-work/visit-C-stack.png]]|n/a|
 |`endVisit(C)`|[[images/how-does-it-work/endVisit-C-stack.png]]|x|
 |`visit(D)`|[[images/how-does-it-work/visit-D-stack.png]]|x|
 |`visit(E)`|[[images/how-does-it-work/visit-E-stack.png]]|x|
