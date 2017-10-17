@@ -31,9 +31,25 @@ This example show a graph with root `A` and its dependencies. Target dependency 
 The following table shows the construction of the dependency graph. The colors indicate:
 - green:
   - Stack: nodes on the path to the target dependency
-  - Graph: new nodes added to the graph
+  - Graph: new edges added to the graph
 - blue: the target dependency `D`
 - red (stack): Omitted nodes
 - white: the constructed graph
+
+|Visitor Call|cutOffDepth|Node Stack|Constructed Graph|
+|---|---|---|---|
+|`visit(A)`|0|[[images/filtering/visit-A-stack.png]]|n/a|
+|`visit(B)`|0|[[images/filtering/visit-B-stack.png]]|n/a|
+|`visit(C)`|0|[[images/filtering/visit-C-stack.png]]|n/a|
+|`endVisit(C)`|0|[[images/filtering/endVisit-C-stack.png]]|n/a|
+|`visit(D)`|2|[[images/filtering/visit-D-stack.png]]|n/a|
+|`visit(E)`|2|[[images/filtering/visit-E-stack.png]]|n/a|
+|`endVisit(E)`|2|[[images/filtering/endVisit-E-stack.png]]|n/a|
+|`visit(F)`|2|[[images/filtering/visit-F-stack.png]]|n/a|
+|`endVisit(F)`|2|[[images/filtering/endVisit-F-stack.png]]|n/a|
+|`endVisit(D)`|1|[[images/filtering/endVisit-D-stack.png]]|[[images/filtering/endVisit-D-graph.png]]|
+|`endVisit(B)`|0|[[images/filtering/endVisit-B-stack.png]]|[[images/filtering/endVisit-B-graph.png]]|
+|`endVisit(A)`|0|[[images/filtering/endVisit-A-stack.png]]|[[images/filtering/endVisit-A-graph.png]]|
+
 
 ## Combining filters
