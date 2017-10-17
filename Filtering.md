@@ -7,3 +7,5 @@ The transitive include/exclude filters work in a similar manner. The only differ
 - Dependencies inherited from *all* `<parent>`'s `<dependencies>` declarations.
 
 ## targetIncludes
+
+## Combining filters
