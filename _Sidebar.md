@@ -3,3 +3,4 @@
 
 - How does it work?
   - [Dependency Graph Construction](Dependency-Graph-Construction)
+  - [Filtering](Filtering)
