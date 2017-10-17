@@ -10,9 +10,11 @@ The `startVisit()` method is only used to build up the stack. The `endVisit()` m
 
 ## Example
 The table below describes the visitation of a module `A` with this dependency tree:
+
 [[images/how-does-it-work/full-graph.png]]
 
-|Call|Stack|Graph|
+
+|Visitor Call|Node Stack|Constructed Graph|
 |---|---|---|
 |`visit(A)`|[[images/how-does-it-work/visit-A-stack.png]]|n/a|
 |`visit(B)`|[[images/how-does-it-work/visit-B-stack.png]]|n/a|
