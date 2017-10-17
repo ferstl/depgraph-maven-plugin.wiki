@@ -9,7 +9,7 @@ This Maven plugin uses its own `DependencyNodeVisitor` implementation to build t
 The `startVisit()` method is only used to build up the stack. The `endVisit()` method constructs an edge consisting of the currently visited node and its parent on the top of the stack.
 
 ## Example
-The table below describes the visitation of a module `A` with this dependency tree:
+The table below describes the visitation of a module `A` with this dependency tree (red indicates a change to the stack or the constructed graph):
 
 [[images/how-does-it-work/full-graph.png]]
 
