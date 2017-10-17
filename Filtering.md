@@ -24,7 +24,7 @@ This filter uses a counter called `cutOffDepth` to keep track which paths should
 When visiting a dependency, the counter will be set to the current size of the node stack if the dependency matches the filter. Otherwise the counter remains untouched. At the end of a visit the counter will be decreased to the actual size of the node stack if it is greater.
 
 ### Example
-This example show a graph with root `A` and its dependencies. Target dependency is node `D`.
+This example shows a graph with root `A` and its dependencies. Target dependency is node `D`.
 
 [[images/filtering/targetIncludes.png]]
 
