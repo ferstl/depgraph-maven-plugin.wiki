@@ -30,7 +30,7 @@ This filter uses a counter called `cutOffDepth` to keep track which paths should
 When visiting a dependency, the counter will be set to the current size of the node stack if the dependency matches the filter. Otherwise the counter remains untouched. At the end of a visit the counter will be decreased to the actual size of the node stack if it is greater.
 
 ### Example
-This example shows a graph with root `A` and its dependencies. Target dependency is node `D`.
+This example shows a graph with root `A` and its dependencies. Target dependencies are nodes `D` and `F`.
 
 [[images/filtering/targetIncludes.png]]
 
@@ -52,7 +52,7 @@ The following table shows the construction of the dependency graph. The colors i
 |`visit(E)`|2|[[images/filtering/visit-E-stack.png]]|n/a|
 |`endVisit(E)`|2|[[images/filtering/endVisit-E-stack.png]]|n/a|
 |`visit(F)`|2|[[images/filtering/visit-F-stack.png]]|n/a|
-|`endVisit(F)`|2|[[images/filtering/endVisit-F-stack.png]]|n/a|
+|`endVisit(F)`|2|[[images/filtering/endVisit-F-stack.png]]|[[images/filtering/endVisit-F-graph.png]]|
 |`endVisit(D)`|1|[[images/filtering/endVisit-D-stack.png]]|[[images/filtering/endVisit-D-graph.png]]|
 |`endVisit(B)`|0|[[images/filtering/endVisit-B-stack.png]]|[[images/filtering/endVisit-B-graph.png]]|
 |`endVisit(A)`|0|[[images/filtering/endVisit-A-stack.png]]|[[images/filtering/endVisit-A-graph.png]]|
