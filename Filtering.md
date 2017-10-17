@@ -38,7 +38,7 @@ The following table shows the construction of the dependency graph. The colors i
 - green:
   - Stack: nodes on the path to the target dependency
   - Graph: new edges added to the graph
-- blue: the target dependency `D`
+- blue: the target dependencies
 - red: Omitted nodes
 - white: the constructed graph
 
