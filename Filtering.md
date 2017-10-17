@@ -32,7 +32,7 @@ When visiting a dependency, the counter will be set to the current size of the n
 ### Example
 This example shows a graph with root `A` and its dependencies. Target dependency is node `D`.
 
-[[images/filtering/targetIncludes.png]]
+[[images/filtering/targetIncudes.png]]
 
 The following table shows the construction of the dependency graph. The colors indicate:
 - green:
