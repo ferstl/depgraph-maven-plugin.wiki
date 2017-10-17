@@ -51,5 +51,5 @@ The following table shows the construction of the dependency graph. The colors i
 |`endVisit(B)`|0|[[images/filtering/endVisit-B-stack.png]]|[[images/filtering/endVisit-B-graph.png]]|
 |`endVisit(A)`|0|[[images/filtering/endVisit-A-stack.png]]|[[images/filtering/endVisit-A-graph.png]]|
 
-
 ## Combining filters
+All available filters can be combined in any way possible. The dependency graph will only show nodes and edges that satisfy all configured filters. The strongest filter among all is the `targetIncludes` filter since it will omit every node that is not on the path to the matching dependencies.
