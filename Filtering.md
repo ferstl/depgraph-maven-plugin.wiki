@@ -11,7 +11,7 @@ This plugin provides three types of filters:
 ## Include and Exclude Filters
 Parameters: `includes` and `excludes`
 
-The include/exclude filters are quite simple. To be displayed in the graph a dependency **must match** the include filter **and must not match** the exclude filter. An empty include filter does always match, an empty exclude filter does never match. So, not defining any filters will match any dependency in the graph.
+The include/exclude filters are quite simple. To be displayed in the graph a dependency **must match** the include filter **and must not match** the exclude filter. An empty include filter does always match, an empty exclude filter does never match. So, not defining any filters will match every dependency in the graph.
 
 ## Transitive Include and Exclude Filters
 Parameters: `transitiveIncludes` and `transitiveExcludes`
