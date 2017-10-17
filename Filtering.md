@@ -24,8 +24,15 @@ This filter uses a counter called `cutOffDepth` to keep track which paths should
 When visiting a dependency, the counter will be set to the current size of the node stack if the dependency matches the filter. Otherwise the counter remains untouched. At the end of a visit the counter will be decreased to the actual size of the node stack if it is greater.
 
 ### Example
-Given this graph with root `A`, its dependencies and a target include of `D`, the dependency visitation would construct the graph as shown in the table below (green shows the nodes on the path to the target and new nodes added to the graph, blue shows the target dependency, white shows the constructed graph):
+This example show a graph with root `A` and its dependencies. Target dependency is node `D`.
 
 [[images/filtering/targetIncludes.png]]
+
+The following table shows the construction of the dependency graph. The colors indicate:
+- green:
+  - Stack: nodes on the path to the target dependency
+  - Graph: new nodes added to the graph
+- blue: the target dependency `D`
+- white: the constructed graph
 
 ## Combining filters
