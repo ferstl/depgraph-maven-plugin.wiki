@@ -1,3 +1,13 @@
+## Introduction
+Filters are powerful means to remove clutter from the dependency graph and to show only what is relevant. The bigger a project is the more filtering should be applied. Otherwise the dependency graph will just look like a ball of wool and won't reveal any useful insights.
+
+Filters should be used to remove dependencies from the graph that do not provide much useful information about the structure of a project. Good candidates are for example utility or infrastructure libraries such as commons-lang, commons-collections, Guava or my-enterprise-project-commons. Almost every project uses some of them everywhere, which is in most cases absolutely fine. However, showing these dependencies in a dependency graph will not reveal useful information about the project.
+
+This plugin provides three types of filters:
+- Plain inclusions and exclusions of dependencies:<br/>These filters are used to just show/hide information that is relevant or not relevant.
+- Inclusions and exclusions for transitive dependencies:<br/>Many projects are using frameworks which have their own dependencies. Showing these transitive dependencies in the graph might not be useful at all or only useful in some special cases.
+- Filters leading to specific dependencies (aka. target dependencies):<br/>It can be important to analyze if a project has a dependency to a certain library, either directly or transitively. For example, if you use some kind of batch framework, it would be useful to know if any of your web front ends have accidentally a dependency to it.
+
 ## includes/excludes
 The include/exclude filters are quite simple. To be displayed in the graph a dependency **must match** the include filter **and must not match** the exclude filter. An empty include filter does always match, an empty exclude filter does never match. So, not defining any filters will match any dependency in the graph.
 
