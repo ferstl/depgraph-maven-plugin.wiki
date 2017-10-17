@@ -8,15 +8,21 @@ This plugin provides three types of filters:
 - Inclusions and exclusions for transitive dependencies:<br/>Many projects are using frameworks which have their own dependencies. Showing these transitive dependencies in the graph might not be useful at all or only useful in some special cases.
 - Filters leading to specific dependencies (aka. target dependencies):<br/>It can be important to analyze if a project has a dependency to a certain library, either directly or transitively. For example, if you use some kind of batch framework, it would be useful to know if any of your web front ends have accidentally a dependency to it.
 
-## includes/excludes
+## Include and Exclude Filters
+Parameters: `includes` and `excludes`
+
 The include/exclude filters are quite simple. To be displayed in the graph a dependency **must match** the include filter **and must not match** the exclude filter. An empty include filter does always match, an empty exclude filter does never match. So, not defining any filters will match any dependency in the graph.
 
-## transitiveIncludes/transitiveExcludes
+## Transitive Include and Exclude Filters
+Parameters: `transitiveIncludes` and `transitiveExcludes`
+
 The transitive include/exclude filters work in a similar manner. The only difference is that the root module and its directly declared dependencies will always be displayed in the graph. Directly declared dependencies are:
 - Dependencies in the `<dependencies>` section
 - Dependencies inherited from *all* `<parent>`'s `<dependencies>` declarations.
 
-## targetIncludes
+## Target Include Filter
+Parameter: `targetIncludes`
+
 When this filter is used the dependency graph will show only the paths to the matching dependencies. This filter is evaluated during [Dependency Graph Construction](Dependency-Graph-Construction).
 
 This filter uses a counter called `cutOffDepth` to keep track which paths should be included in the graph. A dependency will only be displayed in the graph if the path length from the root is at most the 
