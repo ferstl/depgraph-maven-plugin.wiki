@@ -51,7 +51,7 @@ The following table shows the construction of the dependency graph. The colors i
 |`visit(D)`|2|[[images/filtering/visit-D-stack.png]]|n/a|
 |`visit(E)`|2|[[images/filtering/visit-E-stack.png]]|n/a|
 |`endVisit(E)`|2|[[images/filtering/endVisit-E-stack.png]]|n/a|
-|`visit(F)`|2|[[images/filtering/visit-F-stack.png]]|n/a|
+|`visit(F)`|3|[[images/filtering/visit-F-stack.png]]|n/a|
 |`endVisit(F)`|2|[[images/filtering/endVisit-F-stack.png]]|[[images/filtering/endVisit-F-graph.png]]|
 |`endVisit(D)`|1|[[images/filtering/endVisit-D-stack.png]]|[[images/filtering/endVisit-D-graph.png]]|
 |`endVisit(B)`|0|[[images/filtering/endVisit-B-stack.png]]|[[images/filtering/endVisit-B-graph.png]]|
