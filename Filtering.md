@@ -33,6 +33,7 @@ The following table shows the construction of the dependency graph. The colors i
   - Stack: nodes on the path to the target dependency
   - Graph: new nodes added to the graph
 - blue: the target dependency `D`
+- red (stack): Omitted nodes
 - white: the constructed graph
 
 ## Combining filters
