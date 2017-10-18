@@ -19,8 +19,8 @@ In case a dependency is excluded from the graph due to a filter, all of its chil
 Parameters: `transitiveIncludes` and `transitiveExcludes`
 
 The transitive include/exclude filters work in a similar manner. The only difference is that the root module and its directly declared dependencies will always be displayed in the graph. Directly declared dependencies are:
-- Dependencies in the `<dependencies>` section
-- Dependencies inherited from *all* `<parent>`'s `<dependencies>` declarations.
+- Dependencies in the `<dependencies>` section.
+- Dependencies inherited from *all* `<parent>`'s `<dependencies>` section.
 
 ## Target Include Filter
 Parameter: `targetIncludes`
