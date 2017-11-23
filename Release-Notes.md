@@ -1,3 +1,9 @@
+# Version 3.0.1 (Bugfix)
+*Released on 2017-11-23*
+### Bugfixes
+- ([Issue #70](https://github.com/ferstl/depgraph-maven-plugin/issues/70)): Fix an issue where the graph is not correctly displayed on a multi-module project where the modules have different `<parent>s`.
+
+
 # Version 3.0.0
 *Released on 2017-10-14*
 ### New Features
