@@ -1,3 +1,8 @@
+# Version 3.1
+*Released on 2018-04-30*
+### New Feature
+- Allow styling based on classifier in the DOT graph. The style key has been extended to contain a classifier at the end. For more information see https://github.com/ferstl/depgraph-maven-plugin/wiki/Styling#node-styles-styles-for-different-combinations-of-node-properties . Thanks to @void256 for the contribution!
+
 # Version 3.0.1 (Bugfix)
 *Released on 2017-11-23*
 ### Bugfixes
