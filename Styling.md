@@ -108,6 +108,7 @@ The `node-styles` element allows styling a node based on these attributes:
 - scope
 - type
 - version
+- classifier (since version 3.1)
 
 The element contains a list of "style key"/"node style" pairs:
 
@@ -117,11 +118,11 @@ The element contains a list of "style key"/"node style" pairs:
       ...
     }
 
-The style key is a comma-separated string in the form of `<groupId>,<artifactId>,<scope>,<type>,<version>`, where commas at the end can be omitted. For example, the style key `com.github.ferstl,,test` will match all `test` scope dependencies with groupId `com.github.ferstl`.
+The style key is a comma-separated string in the form of `<groupId>,<artifactId>,<scope>,<type>,<version>,<classifier>`, where commas at the end can be omitted. For example, the style key `com.github.ferstl,,test` will match all `test` scope dependencies with groupId `com.github.ferstl`.
 
 To find a matching style for a dependency, the list of node styles will be traversed from top to bottom and the first matching style will be used. So it is recommended to start the configuration with the **most specific** styles.
 
-For `groupId`, `artifactId` and `version` there is a very simple wildcard support, e.g. `com.github.ferstl*` will match all dependencies with a groupId *starting with `com.github.ferstl`*. A wildcard can only occur at the end of a style key element.
+For `groupId`, `artifactId` `version` and `classifier` there is a very simple wildcard support, e.g. `com.github.ferstl*` will match all dependencies with a groupId *starting with `com.github.ferstl`*. A wildcard can only occur at the end of a style key element.
 
 ---
 
