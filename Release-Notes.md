@@ -1,7 +1,7 @@
 # Version 3.2.0 (not yet released)
 ### Improvements
-- [Issue #7](https://github.com/ferstl/depgraph-maven-plugin/issues/7): The plugin does not use the maven-dependency-tree library anymore for calculating the dependency graph. It uses Aether directly. This will lead to 100% accurate dependency graphs when the options `showDuplicates` or `showConflicts` are enabled.
-- [Issue #73](https://github.com/ferstl/depgraph-maven-plugin/issues/73): Edges from parent POMs to their modules in aggregated graphs can now be styled:
+- The plugin does not use the maven-dependency-tree library anymore for calculating the dependency graph. It uses Aether directly. This will lead to 100% accurate dependency graphs when the options `showDuplicates` or `showConflicts` are enabled ([Issue #7](https://github.com/ferstl/depgraph-maven-plugin/issues/7)).
+- Edges from parent POMs to their modules in aggregated graphs can now be styled ([Issue #73](https://github.com/ferstl/depgraph-maven-plugin/issues/73)):
   ```
   "edge-resolution-styles": {
     ...
