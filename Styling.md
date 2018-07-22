@@ -129,9 +129,9 @@ For `groupId`, `artifactId` `version` and `classifier` there is a very simple wi
 ### *`edge-resolution-styles`*: Styles for Different Edge Resolutions
 The `edge-resolution-styles` element allows styling a dependency edge based on the edge's resolution. An edge can have one of these four resolutions:
 - `included`: A regular dependency edge. The target dependency will be included.
+- `parent`: A dependency edge leading from a parent POM to a module (Since 3.2.0).
 - `omitted-for-duplicate`: The target dependency is omitted since it is `included` by another dependency edge
-- `ommitted-for-conflict`: The target dependency is omitted since its version is conflicting with another version of the same dependency.
-- `omitted-for-cycle`: The target dependency is omitted since adding the edge would introduce a cycle.
+- `omitted-for-conflict`: The target dependency is omitted since its version is conflicting with another version of the same dependency.
 
     "edge-resolution-styles" : {
        <resolution> : { /* Attributes as described in the "Edges" chapter */ },
