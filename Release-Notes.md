@@ -1,3 +1,10 @@
+# Version 3.2.0 (not yet released)
+### Bugfixes
+[Issue #76](https://github.com/ferstl/depgraph-maven-plugin/issues/76): The plugin handles wildcard exclusions correctly when `showDuplicates` or `showConflicts` are enabled.
+
+### Improvements
+[Issue #7](https://github.com/ferstl/depgraph-maven-plugin/issues/7): The plugin does not use the maven-dependency-tree library anymore for calculating the dependency graph. It uses Aether directly. This will lead to 100% accurate dependency graphs when the options `showDuplicates` or `showConflicts` are enabled.
+
 # Version 3.1.0
 *Released on 2018-04-30*
 ### New Feature
