@@ -73,6 +73,7 @@ The building blocks of the style configuration are attributes describing **fonts
 | `artifact-id-font` | 2.0.0 | Font to be used for the dependency's artifact ID. |
 | `version-font` | 2.0.0 | Font to be used for the dependency's version. |
 | `scope-font` | 2.0.0 | Font to be used for the dependency's scope. |
+| `optional-font` | 3.2.0 | Font to be used for the dependency's optional indicator. |
 
 ### Edges
 
