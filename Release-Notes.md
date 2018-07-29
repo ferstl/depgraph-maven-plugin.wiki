@@ -15,7 +15,8 @@
       "style": "dashed"
     }
     ...
-  }```
+  }
+  ```
 
 ### Bugfixes
 - [Issue #76](https://github.com/ferstl/depgraph-maven-plugin/issues/76): The plugin handles wildcard exclusions correctly when `showDuplicates` or `showConflicts` are enabled.
