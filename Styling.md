@@ -109,6 +109,7 @@ The `node-styles` element allows styling a node based on these attributes:
 - type
 - version
 - classifier (since version 3.1)
+- `true|false` for optional dependencies (since version 3.2)
 
 The element contains a list of "style key"/"node style" pairs:
 
