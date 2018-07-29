@@ -1,4 +1,10 @@
 # Version 3.2.0 (not yet released)
+### New Features
+- Support for Optional Dependencies ([Issue #79](https://github.com/ferstl/depgraph-maven-plugin/issues/79))
+  - Indicate optional dependencies in all graphs (e.g. with `<optional>` in the DOT graph). Can be disabled with `-DshowOptional=false`.
+  - Omit optional dependencies in the graph with `-DexcludeOptionalDependencies=true`
+  - Support styling for optional dependencies. See the [Styling Documentation](https://github.com/ferstl/depgraph-maven-plugin/wiki/Styling) for further details.
+
 ### Improvements
 - The plugin does not use the maven-dependency-tree library anymore for calculating the dependency graph. It uses Aether directly. This will lead to 100% accurate dependency graphs when the options `showDuplicates` or `showConflicts` are enabled ([Issue #7](https://github.com/ferstl/depgraph-maven-plugin/issues/7)).
 - Edges from parent POMs to their modules in aggregated graphs can now be styled. Such edges are shown as dashed arrows by default. ([Issue #73](https://github.com/ferstl/depgraph-maven-plugin/issues/73)):
