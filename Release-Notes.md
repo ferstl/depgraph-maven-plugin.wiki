@@ -1,6 +1,6 @@
 # Version 3.2.0 (not yet released)
 ### New Features
-- Support for Optional Dependencies ([Issue #79](https://github.com/ferstl/depgraph-maven-plugin/issues/79))
+- Support for optional dependencies ([Issue #79](https://github.com/ferstl/depgraph-maven-plugin/issues/79))
   - Indicate optional dependencies in all graphs (e.g. with `<optional>` in the DOT graph). Can be disabled with `-DshowOptional=false`.
   - Omit optional dependencies in the graph with `-DexcludeOptionalDependencies=true`
   - Support styling for optional dependencies. See the [Styling Documentation](https://github.com/ferstl/depgraph-maven-plugin/wiki/Styling) for further details.
