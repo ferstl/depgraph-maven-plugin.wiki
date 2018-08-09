@@ -1,4 +1,13 @@
+# Version 3.2.1 (Bugfix)
+*Released on 2018-08-09*
+
+### Bugfixes
+- [Issue #82](https://github.com/ferstl/depgraph-maven-plugin/issues/82): The `reduceEdges` option in aggregated graphs did not work correctly in some constellations of non-transitive dependencies. In case of such constellations, the aggregated graph shows redundant edges that should have been reduced. This problem affects all versions since 3.0.0. The detailed description of this issue can be found in the bug report.
+
+This release solves this problem and produces more accurate aggregated graphs.
+
 # Version 3.2.0
+*Released on 2018-07-30*
 ### New Features
 - Support for optional dependencies ([Issue #79](https://github.com/ferstl/depgraph-maven-plugin/issues/79))
   ![Optional Dependencies](https://raw.githubusercontent.com/ferstl/depgraph-maven-plugin/master/src/doc/aggregated-styled.png)
