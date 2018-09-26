@@ -1,3 +1,9 @@
+# Version 3.2.1 (Bugfix, not yet released)
+*not yet released*
+
+### Bugfixes
+- [Issue #84](https://github.com/ferstl/depgraph-maven-plugin/issues/84): The `include`/`exclude` Filters were filtering too much because graph traversal was aborted for all children of a filtered dependency.
+
 # Version 3.2.1 (Bugfix)
 *Released on 2018-08-09*
 
