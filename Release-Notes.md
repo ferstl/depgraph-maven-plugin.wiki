@@ -1,4 +1,4 @@
-# Version 3.2.1 (Bugfix, not yet released)
+# Version 3.2.2 (Bugfix)
 *Released on 2018-09-26*
 
 ### Bugfixes
