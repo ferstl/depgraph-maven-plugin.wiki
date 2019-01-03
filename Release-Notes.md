@@ -1,3 +1,23 @@
+# Version 3.3.0 (Coming soon)
+*Not yet released*
+
+### New Features
+- [Issue #93](https://github.com/ferstl/depgraph-maven-plugin/issues/93): Create dependency graphs from arbitrary artifacts from one of your local or remote repositories without having them checked out (no POM file required):
+
+  ```
+  mvn depgraph:from-artifact -DgroupId=com.example -DartifactId=some-artifact -Dversion=1.0.0
+  ```
+
+### Improvements
+- Various dependency updates for security:
+  - [CVE-2018-7489](https://nvd.nist.gov/vuln/detail/CVE-2018-7489)
+  - [CVE-2018-1258](https://nvd.nist.gov/vuln/detail/CVE-2018-1258)
+  - [CVE-2018-1257](https://nvd.nist.gov/vuln/detail/CVE-2018-1257)
+  - [CVE-2018-11040](https://nvd.nist.gov/vuln/detail/CVE-2018-11040)
+  - [CVE-2018-11039](https://nvd.nist.gov/vuln/detail/CVE-2018-11039)
+
+- [Issue #92](https://github.com/ferstl/depgraph-maven-plugin/issues/92): Set prerequisites to Maven 3.1.0. Starting with version 3.2.0 of this plugin, the minimum required Maven version is 3.1.0. Setting the prerequisites correctly will lead to a more meaningful error message when the plugin is executed with older Maven versions.
+
 # Version 3.2.2 (Bugfix)
 *Released on 2018-09-26*
 
