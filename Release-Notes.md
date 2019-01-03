@@ -5,7 +5,7 @@
 - [Issue #93](https://github.com/ferstl/depgraph-maven-plugin/issues/93): Create dependency graphs from arbitrary artifacts from one of your local or remote repositories without having them checked out (no POM file required):
 
   ```
-  mvn depgraph:from-artifact -DgroupId=com.example -DartifactId=some-artifact -Dversion=1.0.0
+  mvn depgraph:for-artifact -DgroupId=com.example -DartifactId=some-artifact -Dversion=1.0.0
   ```
 
 ### Improvements
