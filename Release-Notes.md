@@ -9,6 +9,8 @@
   ```
 
 ### Improvements
+- [Issue #88](https://github.com/ferstl/depgraph-maven-plugin/issues/88): Add a flag to skip plugin execution. The execution can be skipped on the command line with `-Ddepgraph.skip` or in the POM file with `<skip>true</skip>` in the plugin configuration.
+
 - Various dependency updates for security:
   - [CVE-2018-7489](https://nvd.nist.gov/vuln/detail/CVE-2018-7489)
   - [CVE-2018-1258](https://nvd.nist.gov/vuln/detail/CVE-2018-1258)
