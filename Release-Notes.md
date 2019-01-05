@@ -11,7 +11,7 @@
 ### Improvements
 - [Issue #88](https://github.com/ferstl/depgraph-maven-plugin/issues/88): Add a flag to skip plugin execution. The execution can be skipped on the command line with `-Ddepgraph.skip` or in the POM file with `<skip>true</skip>` in the plugin configuration.
 
-- Various dependency updates for security:
+- Various dependency updates for security. This is just a precaution. The plugin is and was not affected by these vulnerabilities. The vulnerabilities are related to Jackson and Spring. Older Jackson versions were vulnerable to remote code execution when certain additional libraries are on the classpath. This plugin does not use any of these libraries. This plugin does also not have any dependencies to the Spring framework. However, some integration test projects (see `src/test/projects`) do.
   - [CVE-2018-7489](https://nvd.nist.gov/vuln/detail/CVE-2018-7489)
   - [CVE-2018-1258](https://nvd.nist.gov/vuln/detail/CVE-2018-1258)
   - [CVE-2018-1257](https://nvd.nist.gov/vuln/detail/CVE-2018-1257)
