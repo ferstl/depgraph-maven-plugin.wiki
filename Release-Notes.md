@@ -17,6 +17,9 @@
   - [CVE-2018-1257](https://nvd.nist.gov/vuln/detail/CVE-2018-1257)
   - [CVE-2018-11040](https://nvd.nist.gov/vuln/detail/CVE-2018-11040)
   - [CVE-2018-11039](https://nvd.nist.gov/vuln/detail/CVE-2018-11039)
+  - [CVE-2018-19360](https://nvd.nist.gov/vuln/detail/CVE-2018-19360)
+  - [CVE-2018-19361](https://nvd.nist.gov/vuln/detail/CVE-2018-19361)
+  - [CVE-2018-19362](https://nvd.nist.gov/vuln/detail/CVE-2018-19362)
 
 - [Issue #92](https://github.com/ferstl/depgraph-maven-plugin/issues/92): Set prerequisites to Maven 3.1.0. Starting with version 3.2.0 of this plugin, the minimum required Maven version is 3.1.0. Setting the prerequisites correctly will lead to a more meaningful error message when the plugin is executed with older Maven versions.
 
