@@ -1,5 +1,5 @@
-# Version 3.3.0 (Coming soon)
-*Not yet released*
+# Version 3.3.0
+*Released on 2019-01-07*
 
 ### New Features
 - [Issue #93](https://github.com/ferstl/depgraph-maven-plugin/issues/93): Create dependency graphs from arbitrary artifacts from one of your local or remote repositories without having them checked out (no POM file required):
