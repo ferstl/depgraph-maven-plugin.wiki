@@ -65,7 +65,7 @@ The building blocks of the style configuration are attributes describing **fonts
 |:--------- |:----- |:----- |
 | `type` | 2.0.0 | Either `box` , `ellipse` or `polygon`. |
 | `sides` | 2.0.0 | Only relevant for type `polygon`. Defines the number of the polygon's sides. |
-| `color` | 2.0.0 | Text color: See http://www.graphviz.org/doc/info/attrs.html#d:color |
+| `color` | 2.0.0 | Outline color: See http://www.graphviz.org/doc/info/attrs.html#d:color _(note: to set text color, do so inside `default-font`)_ |
 | `fill-color` | 2.0.0 | Fill color: See http://www.graphviz.org/doc/info/attrs.html#d:fillcolor |
 | `style` | 2.0.0 | Style of the node: See http://www.graphviz.org/doc/info/attrs.html#d:style |
 | `default-font` | 2.0.0 | Default font used for text in the node. |
