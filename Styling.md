@@ -124,7 +124,7 @@ The style key is a comma-separated string in the form of `<groupId>,<artifactId>
 
 To find a matching style for a dependency, the list of node styles will be traversed from top to bottom and the first matching style will be used. So it is recommended to start the configuration with the **most specific** styles.
 
-For `groupId`, `artifactId` `version` and `classifier` there is a very simple wildcard support, e.g. `com.github.ferstl*` will match all dependencies with a groupId *starting with `com.github.ferstl`*. A wildcard can only occur at the end of a style key element.
+For `groupId`, `artifactId` `version` and `classifier` there is wildcard support, e.g. `com.github.ferstl*` will match all dependencies with a groupId *starting with `com.github.ferstl`*. `,,,,*-SNAPSHOT` will match all SNAPSHOT dependencies.
 
 ---
 
